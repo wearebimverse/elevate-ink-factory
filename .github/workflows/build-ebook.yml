@@ -1,0 +1,8 @@
+| Archivo                    | Nombre exacto                    |
+| -------------------------- | -------------------------------- |
+| `scripts/generar_ebook.py` | (pegarás el script principal)    |
+| `scripts/utils.py`         | (funciones Hugging Face + Gmail) |
+| `prompts/brief.txt`        | (tu “cerebro” Elevate Ink)       |
+| `templates/pandoc.latex`   | (plantilla PDF)                  |
+| `assets/.gitkeep`          | (solo crea el archivo vacío)     |
+| `README.md`                | (puedes dejar descripción)       |
